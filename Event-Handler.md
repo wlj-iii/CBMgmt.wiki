@@ -1,5 +1,5 @@
 This script is bound to a Google Sheet, and so has several fun things that are entailed in a non-standalone Google Apps Script project. There are several forms that link into this spreadsheet, but all of them can be accessed from a UI menu on opening. The menu options are:
-> * [Check In Asset](https://github.com/wlj-iii/CBMgmt/wiki/Check-In-Asset)
+> * [Check In Asset](https://github.com/wlj-iii/CBMgmt/wiki/_Check-In-Asset)
 > * [Check Out Asset](https://github.com/wlj-iii/CBMgmt/wiki/Check-Out-Asset)
 > * [Mark Asset Missing](https://github.com/wlj-iii/CBMgmt/wiki/Mark-Asset-Missing)
 > * [Fix It Ticket](https://github.com/wlj-iii/CBMgmt/wiki/Fix-It-Ticket)
