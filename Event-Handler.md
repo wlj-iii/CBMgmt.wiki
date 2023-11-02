@@ -1,9 +1,9 @@
 This script is bound to a Google Sheet, and so has several fun things that are entailed in a non-standalone Google Apps Script project. There are several forms that link into this spreadsheet, but all of them can be accessed from a UI menu on opening. The menu options are:
-> * Check In Asset
-> * Check Out Asset
-> * Mark Asset Missing
-> * Fix-It Ticket
-> * MASS CHECK OUT
+> * [Check In Asset](https://github.com/wlj-iii/CBMgmt/wiki/Check-In-Asset)
+> * [Check Out Asset](https://github.com/wlj-iii/CBMgmt/wiki/Check-Out-Asset)
+> * [Mark Asset Missing](https://github.com/wlj-iii/CBMgmt/wiki/Mark-Asset-Missing)
+> * [Fix It Ticket](https://github.com/wlj-iii/CBMgmt/wiki/Fix-It-Ticket)
+> * [MASS CHECK OUT](https://github.com/wlj-iii/CBMgmt/wiki/MASS-CHECK-OUT)
 
 The first four open a sidebar in the Google Sheet with a Google Form embedded that performs its corresponding option, and the above list should link to each action in turn. The last option performs the Check Out Asset in a specific way to every user/chromebook pairing in the sheet labelled 'The Draft'—checking the device out to them with one charger and setting it to be due at the end of the year. This option was initially provided for a speedy recovery after the script was provided to the Tech Department behind schedule, and our records needed to be caught up.
 
